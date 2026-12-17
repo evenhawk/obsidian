@@ -44,5 +44,7 @@ if(<条件>)
 	goto:<label>;
 }
 
-label:<s>
+label:<sentens>
 ```
+goto 语句用来在程序出错时跳到处理或报警,还有用来跳出多层循环时使用
+否则尽量不使用goto语句
