@@ -1,14 +1,19 @@
 ---
-title: Python 装饰器
+title: "Python 装饰器"
 tags:
   - python
   - 函数
   - 装饰器
 status: draft
-updated: 2026-10-06
+updated: 2026-12-23
 ---
 
 # Python 装饰器
+
+> [!question]- 怎样给函数计时，同时保留原函数的返回值？
+> 包装函数在调用前后计时，把原函数的结果返回给调用者。可以用 `functools.wraps` 保留函数信息。
+
+[[函数]] · [[01-今晚复习|复习计划]]
 
 ## 装饰器是什么
 

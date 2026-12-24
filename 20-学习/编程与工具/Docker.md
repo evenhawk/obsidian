@@ -1,14 +1,19 @@
 ---
-title: Docker 学习
+title: "Docker 学习"
 tags:
   - docker
   - 容器
   - 工具
 status: maintained
-updated: 2026-11-15
+updated: 2026-12-23
 ---
 
 # Docker 学习
+
+> [!question]- 删除容器后还要保留日志，应把日志写到哪里？
+> 写到挂载的卷或宿主机目录，再验证新容器能否读取。容器自己的可写层会随容器删除。
+
+[[Conda]] · [[01-今晚复习|复习计划]]
 
 `sudo` : superuser do
 
@@ -39,17 +44,18 @@ docker ps
 ```
 
 ### 删除容器
+
 ```bash
 docker rm <container id>
 ```
 
-
 如果容器正在运行，需要加上 `-f` 表示**强制**（force）删除
+
 ```bash
 docker rm -f <container id>
 ```
-删除容器是 `rm`,删除镜像是 `rmi`
 
+删除容器是 `rm`,删除镜像是 `rmi`
 
 常用docker ps 选项表格:
 
@@ -60,7 +66,6 @@ docker rm -f <container id>
 | `docker ps -q` | 只输出容器 ID（只看编号，无其他信息） |
 | `docker ps --no-trunc` | 完整显示容器 ID，不截断 |
 | `docker ps --filter "status=running"` | 过滤，只保留运行状态容器 |
-
 
 PS输出字段含义：
 

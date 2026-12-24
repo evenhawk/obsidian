@@ -1,5 +1,5 @@
 ---
-title: ONNX/OpenVINO/TensorRT
+title: "ONNX/OpenVINO/TensorRT"
 tags:
   - onnx
   - openvino
@@ -7,10 +7,15 @@ tags:
   - 模型部署
   - 计算机视觉
 status: maintained
-updated: 2026-11-15
+updated: 2026-12-23
 ---
 
 # ONNX/OpenVINO/TensorRT
+
+> [!question]- 换推理后端后，比较速度前先核对什么？
+> 使用同一输入、预处理和后处理，先核对输出误差。再统一设备、精度、批量和预热方式来计时。
+
+[[Ultralytics]] · [[01-今晚复习|复习计划]]
 
 ## 概念
 

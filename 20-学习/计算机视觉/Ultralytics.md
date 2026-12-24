@@ -1,14 +1,19 @@
 ---
-title: Ultralytics
+title: "Ultralytics"
 tags:
   - yolo
   - ultralytics
   - 计算机视觉
 status: maintained
-updated: 2026-11-15
+updated: 2026-12-23
 ---
 
 # Ultralytics
+
+> [!question]- 模型漏检时，怎样区分原模型与导出部署的问题？
+> 用同一张样例图对照原模型和导出模型，核对输入尺寸、类别、阈值和检测框。
+
+[[ONNX-OpenVINO-TensorRT]] · [[01-今晚复习|复习计划]]
 
 **介绍:**
 

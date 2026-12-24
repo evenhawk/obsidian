@@ -1,15 +1,33 @@
+---
+title: "STM32 RCC 时钟"
+tags:
+  - 学习
+  - 嵌入式
+  - 外设
+status: draft
+updated: 2026-12-23
+---
+
 # STM32 RCC 时钟
 
+> [!question]- 外设配置写对了却没反应，先查哪两项时钟配置？
+> 确认外设所属总线的时钟已使能，再核对实际时钟源与分频。用到 GPIO 时也检查端口时钟。
+
+[[GPIO]] · [[TIM]] · [[01-今晚复习|复习计划]]
+
 ## 介绍
+
 RCC全名Reset and clock control 复位与时钟控制器
 是单片机内部一个负责产生/选择/分配时钟信号的精密网络.
 它的核心作用是将原始时钟源,经过倍频/分频/选择,转化为芯片内每个部件所需的时钟频率.
 
 ## 时钟树
+
 时钟树主体结构如图所示
 ![[Pasted image 20261122092055.png]]
 
 ## 时钟源
+
 STM32 常见的高速时钟源包括 HSI 内部 RC 振荡器和 HSE 外部晶振。
 HSI 在 STM32F1 上通常为 8 MHz，但它是内部 RC 振荡器，不是晶振；
 HSE 的频率取决于开发板上的外部晶振，常见值为 8 MHz。
@@ -26,7 +44,9 @@ PCLK2分频系数为1,输出72M
 然后使能系统时钟,设置时钟源为PLL
 
 **PLL 参数只能在 PLL 关闭时改**，所以必须在切换 `SYSCLK` 到 PLL 之前配好
+
 ## 配置流程
+
 startup 启动文件里会先调用 `SystemInit()`,标准库在 `system_stm32f10x.c` 里已经把时钟配到 72M(宏 `SYSCLK_FREQ_72MHz`),所以很多人一行时钟配置都不写也能跑到 72M
 自己再写一遍配置之前要先知道这件事,否则等于重复配置
 
@@ -45,6 +65,7 @@ HSE的配置流程
 唯一要设置为参数的就是配置PLL时候的倍频系数
 HSI 不同的就是在配置PLL的时候要先分频系数为2,然后倍频系数为16为最大
 (8/2)* 16 = 64M
+
 ## 配置代码
 
 **使用HSE到72M**
@@ -55,6 +76,7 @@ HSI 不同的就是在配置PLL的时候要先分频系数为2,然后倍频系�
 *超频可以修改PLL锁相环的倍频因子*
 *但 `RCC_PLLMul_16` 已经是最大档,HSE 8M × 16 = 128M*
 *超频之后 Flash 等待周期、ADC 和 USB 的分频都要跟着改,稳定性不保证*
+
 ```C
 #include "stm32f10x.h"
 
@@ -93,6 +115,7 @@ void RCC_HSE_72M_Init(void)
 AHB:8M
 PCLK1:4M
 PCLK2:8M
+
 ```C
 void RCC_HSI_Init(void)
 {
@@ -114,6 +137,7 @@ void RCC_HSI_Init(void)
 AHB:64M
 PCLK1:32M
 PCLK2:64M
+
 ```C
 void RCC_HSI_PLL_64M_Init(void)
 {
@@ -138,6 +162,7 @@ void RCC_HSI_PLL_64M_Init(void)
 ```
 
 ## 总线上的外设
+
 ### AHB 总线
 
 AHB 是高速总线，`RCC_AHBPeriphClockCmd` 开启
@@ -173,4 +198,3 @@ AHB 是高速总线，`RCC_AHBPeriphClockCmd` 开启
 - WWDG 窗口看门狗
 - BKP 备份域
 - PWR 电源控制
-

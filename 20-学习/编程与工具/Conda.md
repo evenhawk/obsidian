@@ -1,14 +1,19 @@
 ---
-title: Conda
+title: "Conda"
 tags:
   - conda
   - python
   - 环境管理
 status: maintained
-updated: 2026-11-16
+updated: 2026-12-23
 ---
 
 # Conda
+
+> [!question]- 同一脚本在两个环境表现不同，怎么先确认用了哪个解释器？
+> 运行 `conda info --envs` 查看活动环境，再用 `python -c "import sys; print(sys.executable)"` 核对路径。
+
+[[Ultralytics]] · [[01-今晚复习|复习计划]]
 
 **介绍:**
 
