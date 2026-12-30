@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="406" viewBox="0 0 900 406"><rect width="900" height="406" rx="18" fill="#f6f9fc"/><style>text{font:21px Microsoft YaHei,sans-serif;fill:#16324a} .t{font-weight:bold;font-size:25px}.b{fill:#0866bc}.r{fill:#bf382f}.s{font-size:18px}path,line,circle,polygon{stroke:#173f52;fill:none;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round}.v{stroke:#1375c1}.dot{fill:#173f52}</style><text x="32" y="44" class="t">01　先接深色回路，再加蓝色电压表</text>
+<path d="M128 194V117H314 M402 117H609V178 M609 218V321H128V222 M98 194H158 M112 222H144 M374 321V349 M350 349H398 M359 359H389 M368 369H380"/>
+<rect x="314" y="103" width="88" height="28" fill="#ffe5a9" stroke="#173f52" stroke-width="3"/>
+<text x="303" y="89">R1　330 Ω</text><text x="33" y="214">5 V</text><text x="157" y="185" class="r">+</text><text x="156" y="242">−</text>
+<polygon points="585,178 633,178 609,218" style="fill:#fb7164"/><path d="M585 218H633 M642 185l24 -16 -9 1m9 -1 -4 9 M648 200l24 -16 -9 1m9 -1 -4 9" style="stroke:#bf382f"/>
+<text x="466" y="173">A　阳极</text><text x="466" y="237">K　阴极</text><text x="471" y="269" class="s">横杠这一端</text><text x="418" y="366">GND　0 V</text>
+<path d="M609 117H770V177 M770 251V321H609" class="v"/><circle cx="770" cy="214" r="37" class="v"/><text x="761" y="222" class="t b">V</text><text x="785" y="165" class="b">+</text><text x="785" y="277" class="b">−</text><text x="696" y="95" class="b">测 LED 压降</text>
+<circle cx="609" cy="117" r="5" class="dot"/><circle cx="609" cy="321" r="5" class="dot"/><circle cx="374" cy="321" r="5" class="dot"/><text x="19" y="366" style="font-size:16px">电池负极与 LED 阴极接在同一条线上</text></svg>

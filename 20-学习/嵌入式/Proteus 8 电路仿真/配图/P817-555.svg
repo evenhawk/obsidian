@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="562" viewBox="0 0 900 562"><rect width="900" height="562" rx="18" fill="#f6f9fc"/><style>text{font:21px Microsoft YaHei,sans-serif;fill:#16324a} .t{font-weight:bold;font-size:25px}.b{fill:#0866bc}.r{fill:#bf382f}.s{font-size:18px}path,line,circle,polygon{stroke:#173f52;fill:none;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round}.v{stroke:#1375c1}.dot{fill:#173f52}</style><text x="30" y="43" class="t">03　NE555 自动闪灯</text><text x="860" y="43" text-anchor="end" class="s b">蓝色 A、B 是示波器测点</text>
+<path d="M136 89H552V159 M416 159V89 M136 89V135 M136 197V228H350 M136 228V264 M136 326V410 M136 360H350 M272 360V302H350 M136 432V490H751V423 M465 392V490 M589 356H616V410 M616 432V490 M589 227H750V265 M750 323V383 M751 423V428"/>
+<rect x="350" y="159" width="239" height="233" rx="8" fill="#e2eaf2" stroke="#173f52" stroke-width="3"/>
+<text x="125" y="76" class="r">+5 V</text><text x="411" y="144" text-anchor="middle">8 VCC</text><text x="551" y="144" text-anchor="middle">4 RESET</text>
+<text x="367" y="235">7 DIS</text><text x="367" y="309">6 THR</text><text x="367" y="367">2 TR</text><text x="567" y="235" text-anchor="end">3 Q</text><text x="567" y="367" text-anchor="end">5 CV</text><text x="466" y="195" text-anchor="middle" class="t">NE555</text><text x="476" y="427">1 GND</text>
+<g fill="#ffe5a9" stroke="#173f52" stroke-width="3"><rect x="124" y="135" width="24" height="62"/><rect x="124" y="264" width="24" height="62"/><rect x="738" y="265" width="24" height="58"/></g>
+<text x="158" y="172">R1　10 kΩ</text><text x="158" y="293">R2</text><text x="158" y="319">68 kΩ</text><text x="779" y="286">R3</text><text x="779" y="312">1 kΩ</text>
+<path d="M108 410H164 M108 432H164 M588 410H644 M588 432H644 M465 490V510 M441 510H489 M450 520H480 M458 530H472"/>
+<text x="176" y="430">C1　10 µF</text><text x="556" y="469" class="s">C2　10 nF</text>
+<polygon points="727,383 775,383 751,423" style="fill:#fb7164"/><path d="M728 423H774 M780 386l21 -15 -7 1m7 -1 -4 8 M785 400l21 -15 -7 1m7 -1 -4 8" class="r" style="stroke:#bf382f"/><text x="677" y="368" class="s">LED A</text><text x="769" y="450" class="s">K</text>
+<path class="v" d="M136 360H75 M675 227V180"/><text x="44" y="368" class="b t">B</text><text x="666" y="166" class="b t">A</text>
+<circle cx="416" cy="89" r="5" class="dot"/><circle cx="136" cy="228" r="5" class="dot"/><circle cx="136" cy="360" r="5" class="dot"/><circle cx="272" cy="360" r="5" class="dot"/><circle cx="465" cy="490" r="5" class="dot"/><circle cx="616" cy="490" r="5" class="dot"/><circle cx="675" cy="227" r="5" class="dot"/>
+<text x="132" y="526">电池负极　0 V</text></svg>

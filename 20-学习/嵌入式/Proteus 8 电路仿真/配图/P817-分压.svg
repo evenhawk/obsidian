@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="412" viewBox="0 0 900 412"><rect width="900" height="412" rx="18" fill="#f6f9fc"/><style>text{font:21px Microsoft YaHei,sans-serif;fill:#16324a} .t{font-weight:bold;font-size:25px}.b{fill:#0866bc}.r{fill:#bf382f}.s{font-size:18px}path,line,circle,polygon{stroke:#173f52;fill:none;stroke-width:3.4;stroke-linejoin:round;stroke-linecap:round}.v{stroke:#1375c1}.dot{fill:#173f52}</style><text class="t" x="36" y="46">A　按键上拉</text><text class="t" x="488" y="46">B　两只电阻分压</text>
+<path d="M450 30V380" style="stroke:#d9e4ec;stroke-width:2"/>
+<g transform="translate(150,0)"><path d="M-25 98H25 M0 98V129 M0 179V241 M0 301V346 M-22 346H22 M-14 356H14 M-6 366H6"/>
+<rect x="-11" y="129" width="22" height="50" stroke="#173f52" stroke-width="3" fill="#ffe5a9"/><text x="-22" y="85" class="r">+5 V</text><text x="30" y="160">R1　10 kΩ</text><text x="-94" y="216" class="b">KEY</text>
+<path class="v" d="M0 210H166V242 M166 304V328H0"/><circle cx="166" cy="273" r="31" class="v"/><text x="158" y="281" class="b">V</text><text x="178" y="236" class="b">+</text><text x="179" y="325" class="b">−</text>
+<circle cx="0" cy="210" r="5" class="dot"/><circle cx="0" cy="328" r="5" class="dot"/>
+<circle cx="0" cy="246" r="5"/><circle cx="0" cy="296" r="5"/><path d="M0 291L-30 248"/><text x="17" y="277" class="s">BUTTON</text>
+<text x="35" y="368" class="s">接电池负极和 GND</text></g><g transform="translate(596,0)"><path d="M-25 98H25 M0 98V129 M0 179V241 M0 301V346 M-22 346H22 M-14 356H14 M-6 366H6"/>
+<rect x="-11" y="129" width="22" height="50" stroke="#173f52" stroke-width="3" fill="#ffe5a9"/><text x="-22" y="85" class="r">+5 V</text><text x="30" y="160">R1　10 kΩ</text><text x="-94" y="216" class="b">Vout</text>
+<path class="v" d="M0 210H166V242 M166 304V328H0"/><circle cx="166" cy="273" r="31" class="v"/><text x="158" y="281" class="b">V</text><text x="178" y="236" class="b">+</text><text x="179" y="325" class="b">−</text>
+<circle cx="0" cy="210" r="5" class="dot"/><circle cx="0" cy="328" r="5" class="dot"/>
+<rect x="-11" y="241" width="22" height="60" stroke="#173f52" stroke-width="3" fill="#ffe5a9"/><text x="22" y="277" class="s">R2　10 kΩ</text>
+<text x="35" y="368" class="s">接电池负极和 GND</text></g></svg>
