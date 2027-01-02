@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"21247104dfed1bee","type":"text","x":0,"y":0,"width":1220,"height":130,"text":"## CoTeacher　/　我的编程课\n\n沿线打开课程，点击链接回到原笔记。　　[[CoTeacher/05 界面与功能候选|产品对照与界面清单]]"},
+		{"id":"66b1dfec93a10dea","type":"text","x":0,"y":200,"width":360,"height":190,"text":"### 01　今日\n\n[[CoTeacher/00 今天|看今天与下两次课]]\n\n45 分钟，或忙时做 10 分钟。","color":"#288888"},
+		{"id":"e23f47f11e4c1d7a","type":"text","x":430,"y":200,"width":360,"height":190,"text":"### 02　课堂\n\n[[CoTeacher/课堂/CT01 五个请求|打开第一讲]]\n\n读完收起讲解，直接填空。","color":"#288888"},
+		{"id":"b651f99ef6cd953b","type":"text","x":860,"y":200,"width":360,"height":190,"text":"### 03　实验\n\n[[CoTeacher/课堂/CT07 发布 v0.1|做一次可复现的交付]]\n\n自己预测，再运行本机样例。","color":"#288888"},
+		{"id":"1b27227cc709c669","type":"text","x":860,"y":470,"width":360,"height":190,"text":"### 04　交卷\n\n[[CoTeacher/02 交卷与批改|查看提交和反馈]]\n\n原文勾选，在对话中发「批改」。","color":"#6571bd"},
+		{"id":"6cccc4a1184ba499","type":"text","x":430,"y":470,"width":360,"height":190,"text":"### 05　复测\n\n[[CoTeacher/03 复习本|看有证据的进步]]\n\n换一个条件，独立答一次。","color":"#6571bd"},
+		{"id":"e4d698020fa6bafd","type":"text","x":0,"y":470,"width":360,"height":190,"text":"### 06　计划\n\n[[CoTeacher/01 学期计划|查看 16 次课与验收]]\n\n用错题调整下次练习。","color":"#6571bd"},
+		{"id":"d83046aa036b2353","type":"text","x":0,"y":730,"width":1220,"height":90,"text":"**老师的准备**　　[[CoTeacher/04 备课方法|研究与教案]]　 · 　[[CoTeacher/课堂/CT04 小测 A|第一次周测]]　 · 　[[CoTeacher/课堂/CT15 篡改未来数据|Python 实操]]　 · 　[[CoTeacher/课堂/CT16 第 10 章验收|独立验收]]"},
+		{"id":"e0d822fb4e0e8461","type":"text","x":0,"y":880,"width":1220,"height":90,"text":"**界面候选，尚未实现**　　[[CoTeacher/05 界面与功能候选#备选界面|跳空表单、自动通知、屏幕助手]]　 · 　[[CoTeacher/05 界面与功能候选#试完再决定做软件还是保留笔记|记录一次真实的不便]]","color":"#b38644"}
+	],
+	"edges":[
+		{"id":"2dfe56a20d15c60f","fromNode":"66b1dfec93a10dea","toNode":"e23f47f11e4c1d7a","fromSide":"right","toSide":"left","toEnd":"arrow"},
+		{"id":"58bfa0bc0ebb3ce6","fromNode":"e23f47f11e4c1d7a","toNode":"b651f99ef6cd953b","fromSide":"right","toSide":"left","toEnd":"arrow"},
+		{"id":"f5d541c4d34bbbff","fromNode":"b651f99ef6cd953b","toNode":"1b27227cc709c669","fromSide":"bottom","toSide":"top","toEnd":"arrow"},
+		{"id":"9fdf4cf4aa173cb5","fromNode":"1b27227cc709c669","toNode":"6cccc4a1184ba499","fromSide":"left","toSide":"right","toEnd":"arrow"},
+		{"id":"373f4a16a8e0b14c","fromNode":"6cccc4a1184ba499","toNode":"e4d698020fa6bafd","fromSide":"left","toSide":"right","toEnd":"arrow"},
+		{"id":"51f61a45267c7594","fromNode":"e4d698020fa6bafd","toNode":"66b1dfec93a10dea","fromSide":"top","toSide":"bottom","toEnd":"arrow"}
+	]
+}
